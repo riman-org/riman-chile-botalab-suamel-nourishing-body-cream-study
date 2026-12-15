@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-botalab-suamel-nourishing-body-cream-study
+Description (306/350 chars): RIMAN Skincare & BOTALAB Suamel Nourishing Body Cream (Chile): Clinical & Market Evaluation of BOTALAB Suamel Nourishing Body Cream in the Chilean Microclimate... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-botalab-suamel-nourishing-body-cream-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-botalab-suamel-nourishing-body-cream-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-botalab-suamel-nourishing-body-cream-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-botalab-suamel-nourishing-body-cream-study/
