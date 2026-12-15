@@ -861,5 +861,9 @@
       ],
       "conclusion": "Cette étude établit que le BOTALAB Suamel Nourishing Body Cream possède une compatibilité biophysique supérieure avec les divers microclimats du Chili, comme en témoignent les scores T2B élevés pour la texture et le caractère non collant. Cependant, le succès commercial est entravé par un NPS négatif (-11,0) enraciné dans l'incertitude des consommateurs concernant l'efficacité à long terme. Les données indiquent que surmonter cette barrière nécessite de passer des ventes transactionnelles à des modèles relationnels, en exploitant spécifiquement les consultations personnalisées et les remises groupées qui résonnent avec 90-97 % de l'audience cible. En abordant les préoccupations relatives au profil olfactif et en renforçant la confiance grâce à une communication transparente sur les brevets et des options de paiement flexibles en CLP, BOTALAB peut convertir son fort intérêt initial pour l'essai en une fidélité à la marque durable sur le marché latino-américain."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
